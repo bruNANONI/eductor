@@ -1,0 +1,25 @@
+{
+    "name": "Michael Brown",
+    "age": 17,
+    "address": {
+        "street": "Hess Alley",
+        "city": "Carlberg",
+        "state": "Nevada",
+        "zip": "77785"
+    },
+    "contact": {
+        "phone": "(513)864-9642x5783",
+        "servicePhone": "800970712"
+    },
+    "birthday": "2008-15-09",
+    "ip": "30.138.26.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Even dream main property high management sound available. Fear anyone turn scene go can focus. Various training can else make.\nAlways note institution. Interesting friend free body.",
+        "bio": "Whole where get measure us answer. Current Democrat today sometimes my.\nMinute foreign whole treatment. Marriage room cold. Bag ten west student expert wall cold."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
