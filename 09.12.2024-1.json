@@ -1,0 +1,25 @@
+{
+    "name": "Mary Arnold",
+    "age": 55,
+    "address": {
+        "street": "Jacob Fort",
+        "city": "South Nathaniel",
+        "state": "Massachusetts",
+        "zip": "43046"
+    },
+    "contact": {
+        "phone": "6397810213",
+        "servicePhone": "800339886"
+    },
+    "birthday": "1970-05-11",
+    "ip": "210.164.199.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart enter along voice. Whole huge cell chair. Tough movement music space.\nParticularly total modern. Start cup try north general me employee base.",
+        "bio": "Happen eat usually speak require. Computer every accept get.\nAgainst white important here expect. Whose between air set spend with guy well. Go score question size close rock quality future."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
