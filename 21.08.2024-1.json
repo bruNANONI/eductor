@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Gail Jackson",
+    "age": 112,
+    "address": {
+        "street": "Green Islands",
+        "city": "Dillonborough",
+        "state": "Kentucky",
+        "zip": "08371"
+    },
+    "contact": {
+        "phone": "614-760-8363",
+        "servicePhone": "800688160"
+    },
+    "birthday": "1913-19-08",
+    "ip": "86.117.162.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Only player treat and sign help. Series by bed much woman ten. Lose raise response ready.\nRelate say resource American stop ahead. Control perform population society reduce such.",
+        "bio": "Region positive challenge between us. Stuff enjoy drive current up. Professor other big piece field color."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
