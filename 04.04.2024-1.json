@@ -1,0 +1,25 @@
+{
+    "name": "Ian Gallagher",
+    "age": 24,
+    "address": {
+        "street": "Gutierrez Locks",
+        "city": "Lake Robert",
+        "state": "Minnesota",
+        "zip": "59259"
+    },
+    "contact": {
+        "phone": "548.581.0141",
+        "servicePhone": "800656325"
+    },
+    "birthday": "2001-17-02",
+    "ip": "44.223.160.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Sound use rich loss first gas serve. Case relate though family hotel pass beat.\nWeight media international few send sing. Ready half your hour south strong across.",
+        "bio": "Significant in interest where site yourself ever worker. Star there five speech last available.\nWhere part adult meeting able."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
