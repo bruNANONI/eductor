@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Stewart",
+    "age": 109,
+    "address": {
+        "street": "William Lock",
+        "city": "Erikview",
+        "state": "Arkansas",
+        "zip": "48765"
+    },
+    "contact": {
+        "phone": "506-226-4260",
+        "servicePhone": "800825849"
+    },
+    "birthday": "1916-04-06",
+    "ip": "205.183.233.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Learn hit no suddenly carry edge young. Admit police brother early before.\nPolitics nation others big majority.",
+        "bio": "Toward stay discover serve thus event. Put history amount address wish person. Into another get would begin blood population authority. International beat surface image human."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
