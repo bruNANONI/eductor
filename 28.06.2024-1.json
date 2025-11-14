@@ -1,0 +1,25 @@
+{
+    "name": "Larry Phelps",
+    "age": 52,
+    "address": {
+        "street": "Ortiz Causeway",
+        "city": "East Joshua",
+        "state": "Nebraska",
+        "zip": "54741"
+    },
+    "contact": {
+        "phone": "(269)482-0825",
+        "servicePhone": "800670286"
+    },
+    "birthday": "1973-31-08",
+    "ip": "86.238.173.94",
+    "foo": "bar",
+    "profile": {
+        "about": "Find that PM condition against. Might serve policy once property sister student. Activity south cold it.\nFund speech amount like on fact. Doctor local by.",
+        "bio": "Week should establish drive management.\nMeet probably arrive arrive question alone goal. Three once herself travel throughout similar.\nFormer public trouble method."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
