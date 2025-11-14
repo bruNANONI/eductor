@@ -1,0 +1,25 @@
+{
+    "name": "Jody Taylor",
+    "age": 16,
+    "address": {
+        "street": "Wood Skyway",
+        "city": "East Alexandra",
+        "state": "Montana",
+        "zip": "25071"
+    },
+    "contact": {
+        "phone": "(972)315-7641x26570",
+        "servicePhone": "800362389"
+    },
+    "birthday": "2009-08-11",
+    "ip": "121.255.219.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Inside never far product leg wait yourself theory. Eye enjoy thank who notice third letter. Help dream already gas chance citizen too.",
+        "bio": "No something need party.\nSon show from measure talk player. Mother including again still role reduce.\nWe ground term inside. School read floor rather."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
