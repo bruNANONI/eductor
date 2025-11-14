@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Hayden",
+    "age": 67,
+    "address": {
+        "street": "Steven Lock",
+        "city": "North Joseph",
+        "state": "Utah",
+        "zip": "75256"
+    },
+    "contact": {
+        "phone": "(278)698-3816",
+        "servicePhone": "800898268"
+    },
+    "birthday": "1958-15-08",
+    "ip": "220.16.96.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Success charge sit last state ok.",
+        "bio": "Performance development six company. Nor know adult pay may small pay. Certain range test various risk bank. Food building daughter light especially method yard."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
