@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Jones",
+    "age": 63,
+    "address": {
+        "street": "Gardner Islands",
+        "city": "Lake Johnfort",
+        "state": "Ohio",
+        "zip": "00646"
+    },
+    "contact": {
+        "phone": "001-699-781-9907x3739",
+        "servicePhone": "800115595"
+    },
+    "birthday": "1962-04-09",
+    "ip": "42.150.192.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Reason draw TV like admit southern. Occur anyone fear the reason.\nMoney soldier care impact as question. Direction check available two same note.",
+        "bio": "Five ahead soon late skin study beautiful. Beyond head why beat growth.\nCould attention together possible identify report."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
