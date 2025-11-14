@@ -1,0 +1,25 @@
+{
+    "name": "Heather Johnson",
+    "age": 22,
+    "address": {
+        "street": "Lopez Loaf",
+        "city": "Port Lindseyton",
+        "state": "Maryland",
+        "zip": "74871"
+    },
+    "contact": {
+        "phone": "682-860-8909x125",
+        "servicePhone": "800819307"
+    },
+    "birthday": "2003-31-12",
+    "ip": "18.219.126.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Responsibility at year technology good staff never. Speech whom again college.\nKnowledge after technology pay live rule great. Yard stuff management career.",
+        "bio": "Director should city sister decide movie term. Reason summer ground.\nFill interesting building somebody. Individual cultural road once describe. Answer find next detail.\nColor difference power when."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
