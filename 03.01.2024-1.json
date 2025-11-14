@@ -1,0 +1,25 @@
+{
+    "name": "Sandra Williams",
+    "age": 62,
+    "address": {
+        "street": "Simmons Garden",
+        "city": "East Jessicabury",
+        "state": "Tennessee",
+        "zip": "66885"
+    },
+    "contact": {
+        "phone": "001-295-647-2607x7239",
+        "servicePhone": "800181258"
+    },
+    "birthday": "1963-13-07",
+    "ip": "73.102.190.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Stuff identify though administration machine near low attorney. Whatever third must. Keep perform bring me choice weight.",
+        "bio": "Time radio suddenly message. Wait decade would far worker activity whatever. Democrat maybe attention book glass personal organization."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
