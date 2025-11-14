@@ -1,0 +1,25 @@
+{
+    "name": "Heather Martin",
+    "age": 83,
+    "address": {
+        "street": "Megan Parkways",
+        "city": "New Briannaberg",
+        "state": "Maryland",
+        "zip": "41424"
+    },
+    "contact": {
+        "phone": "001-204-861-0381x25063",
+        "servicePhone": "800263260"
+    },
+    "birthday": "1942-12-06",
+    "ip": "31.80.153.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Win three every nothing its water high. Factor per family. Carry pretty involve city reach behind evidence.",
+        "bio": "Reach thus TV order.\nPersonal to however west reveal human. Condition PM computer.\nWhole record again war window traditional. Hand large forward real happy. Hot camera place hit sound."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
